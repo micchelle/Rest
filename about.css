@@ -1,0 +1,34 @@
+.container {
+    display: flex;
+}
+
+.box-1 {
+    flex: 1;
+    height: 300px;
+    background-color: rgb(102, 102, 102);
+    background-image: url(restaurant.jpeg);
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.box-2 {
+    flex: 2;
+    height: 300px;
+    background-color: rgb(150, 150, 150);
+
+}
+
+.words {
+    margin: 40px;
+}
+
+@media (max-width: 450px ) {
+    .container {
+        height: 500px;
+        flex-direction: column;
+    }
+
+    .box-2{
+        flex: 2;
+    }
+}
